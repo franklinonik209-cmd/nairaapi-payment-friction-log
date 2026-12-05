@@ -22,6 +22,7 @@ Card declined at checkout; RBI e-mandate block (India); $0 international limit o
 ## Read the data
 
 - [evidence-log.md](evidence-log.md): the full dataset, with every entry, its source, corroboration notes and the dated FX-spread index snapshots.
+- [failure-modes.md](failure-modes.md): the 42 rows collapsed into 12 named failure modes, each mapped to the layer where the payment dies, what the developer sees, and the design answer that prevents it.
 
 ## Method and limits
 
