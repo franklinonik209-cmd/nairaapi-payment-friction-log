@@ -38,7 +38,7 @@ Corrections are welcome: open an issue with the public source link. New reports 
 
 ## Who maintains this
 
-The NairaAPI project, which is building one API key for frontier models with payment in naira: https://onikanglobal.com/nairaapi.html
+The NairaAPI project, which is building one API key for frontier models with payment in naira. The gateway is in free beta: get a capped beta API key at https://onikanglobal.com/nairaapi.html#beta
 
 ## License
 

@@ -37,7 +37,7 @@ Every mode below is traceable to named entries in the evidence log. No mode is i
 
 ## Who maintains this
 
-The NairaAPI project, which is building one API key for frontier models with payment in naira: https://onikanglobal.com/nairaapi.html
+The NairaAPI project, which is building one API key for frontier models with payment in naira. The gateway is in free beta: get a capped beta API key at https://onikanglobal.com/nairaapi.html#beta
 
 ## License
 
